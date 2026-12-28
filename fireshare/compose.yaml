@@ -16,7 +16,7 @@ services:
     cap_add:
       - SETUID
       - SETGID
-    image: shaneisrael/fireshare:1.9.7-lite@sha256:1d4b70f7d050805c17c20cde2118d2b2f36c588b6a1b4d4126fc8edbfc2ede48
+    image: shaneisrael/fireshare:1.10.2-lite@sha256:d1b7a9129d32009dd7527302d5a561bf4729badeae61a041e81b4a94f6fccaea
     ports:
       - 8080:80/tcp
     environment:
