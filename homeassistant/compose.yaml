@@ -17,7 +17,7 @@ services:
       - CHOWN
       - SETUID
       - SETGID
-    image: lscr.io/linuxserver/homeassistant:2026.11.3@sha256:6d895a49608cfdd7957bd6634169b2ed0ccd8e119d60fb21ffc5c9ee2dafbc79
+    image: lscr.io/linuxserver/homeassistant:2026.12.4@sha256:25c070eb6e3b203462e81f2d877f5423643b42c1e9ffcd2991ad70deb07d6e82
     network_mode: host
     environment:
       - PUID=1000
