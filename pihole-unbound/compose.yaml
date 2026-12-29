@@ -1,7 +1,7 @@
 ---
 services:
   pihole-unbound:
-    image: mpgirro/pihole-unbound:2026.12.0@sha256:67f993431f114aede3b53d022478dd22e02566add46c9bf5cd75788e601ee872
+    image: docker.io/mpgirro/pihole-unbound:2026.12.0@sha256:67f993431f114aede3b53d022478dd22e02566add46c9bf5cd75788e601ee872
     hostname: ${HOSTNAME}
     domainname: ${DOMAIN_NAME}
     restart: unless-stopped
