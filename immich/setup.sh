@@ -58,7 +58,6 @@ sudo ufw allow 2283/tcp
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 
 DIRS=(
-  "library"
   "cache"
   "ml-cache"
   "ml-config"
@@ -70,3 +69,6 @@ for dir in "${DIRS[@]}"; do
   mkdir -p "$SCRIPT_DIR/$dir"
   sudo chown -R 1000:1000 "$SCRIPT_DIR/$dir"
 done
+
+mkdir -p /mnt/media/immich
+sudo chown -R 1000:1000 /mnt/media/immich
